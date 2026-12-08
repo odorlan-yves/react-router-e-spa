@@ -1,0 +1,6 @@
+export const items = [
+{id:"1",nome:"Introdução ao React",categoria:"Desenvolvimento",descricao:"Aprenda os fundamentos do React, componentes, props e estado para construir interfaces modernas.",nivel:"Iniciante",duracao:"4 horas",cor:"from-cyan-500 to-blue-600",icone:"⚛️"},
+{id:"2",nome:"Dominando o JavaScript",categoria:"Programação",descricao:"Explore funções, arrays, objetos, métodos modernos e boas práticas da linguagem JavaScript.",nivel:"Intermediário",duracao:"6 horas",cor:"from-amber-400 to-orange-500",icone:"✨"},
+{id:"3",nome:"Interfaces com Tailwind CSS",categoria:"Design",descricao:"Crie layouts responsivos com classes utilitárias e desenvolva interfaces consistentes.",nivel:"Iniciante",duracao:"3 horas",cor:"from-emerald-400 to-teal-600",icone:"🎨"},
+{id:"4",nome:"Rotas com React Router",categoria:"Desenvolvimento",descricao:"Organize aplicações SPA com rotas aninhadas, parâmetros dinâmicos e navegação.",nivel:"Intermediário",duracao:"5 horas",cor:"from-violet-500 to-purple-700",icone:"🧭"}
+];
